@@ -17,8 +17,8 @@ ${status}    available
 *** Test Cases ***
 # Descritivo de Negócio + Passos de Automação
 Post pet
-    # Mopntar a mesnagem / bory
-    ${body}    Create Dictionary    id=${id}    category=${category}    name=${name}    
+    # Montar a mesnagem / bory
+    ${body}    Create Dictionary    id=${id}    category=${category}    name=${name}  
     ...                             photoUrls=${photoUrls}    tags=${tags}    status=${status}
 
     # Executar
